@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  body {
+    @apply font-poppins bg-ivory text-darkbrown antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-playfair;
+  }
+}
+
+.mandala-pattern {
+  background-image: url('https://www.transparenttextures.com/patterns/mandala.png');
+  opacity: 0.05;
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-premium;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #F5E6D3 50%, #D4AF37 100%);
+}
+
+.maroon-gradient {
+  background: linear-gradient(135deg, #800020 0%, #a00028 100%);
+}
